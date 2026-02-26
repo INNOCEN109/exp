@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ExpressTech — Security Redefined</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Inter,sans-serif;
+background:#020403;
+color:white;
+overflow-x:hidden;
+}
+
+/* LOADER */
+
+#loader{
+position:fixed;
+width:100%;
+height:100%;
+background:#020403;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+}
+
+#loader h1{
+color:#00ff88;
+font-size:42px;
+letter-spacing:10px;
+animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+0%,100%{opacity:.3}
+50%{opacity:1}
+}
+
+/* HEADER */
+
+header{
+
+position:fixed;
+top:0;
+width:100%;
+padding:18px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(20px);
+z-index:1000;
+
+}
+
+.logo{
+
+color:#00ff88;
+font-weight:600;
+letter-spacing:4px;
+
+}
+
+
+nav{
+
+display:flex;
+gap:25px;
+align-items:center;
+
+}
+
+nav a{
+
+color:white;
+text-decoration:none;
+
+}
+
+.quote{
+
+background:#00ff88;
+color:black;
+padding:10px 22px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+box-shadow:0 0 20px #00ff88;
+
+}
+
+/* HERO */
+
+.hero{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+flex-direction:column;
+padding:20px;
+
+}
+
+.hero h1{
+
+font-size:clamp(32px,6vw,72px);
+font-weight:600;
+
+}
+
+.hero p{
+
+color:#aaa;
+margin-top:10px;
+
+}
+
+/* SERVICES */
+
+.services{
+
+padding:120px 20px;
+max-width:1200px;
+margin:auto;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+
+}
+
+.card{
+
+background:rgba(0,255,136,0.05);
+border-radius:20px;
+overflow:hidden;
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+box-shadow:0 0 30px rgba(0,255,136,.2);
+
+}
+
+.card img{
+
+width:100%;
+height:200px;
+object-fit:cover;
+
+}
+
+.card-content{
+
+padding:20px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+padding:60px 20px;
+text-align:center;
+border-top:1px solid rgba(0,255,136,.2);
+
+}
+
+footer a{
+
+color:#00ff88;
+text-decoration:none;
+
+}
+
+/* FLOAT WHATSAPP */
+
+.whatsapp{
+
+position:fixed;
+bottom:20px;
+right:20px;
+width:65px;
+height:65px;
+background:#00ff88;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+color:black;
+font-weight:600;
+text-decoration:none;
+box-shadow:0 0 20px #00ff88;
+
+}
+
+/* CANVAS */
+
+canvas{
+
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+
+}
+
+/* VIDEO ORIGINAL SIZE FIX */
+.video-box {
+  width: 100%;
+  max-width: 700px;
+  aspect-ratio: 16/9;
+  margin: auto;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+.video-box video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 15px;
+}
+</style>
+</head>
+<body>
+
+<div id="loader">
+<h1>EXPRESSTECH</h1>
+</div>
+
+<header>
+
+<div class="logo">EXPRESSTECH</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Services</a>
+
+<a href="https://wa.me/919271769166" class="quote">
+Get Quote
+</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Security that moves with intelligence</h1>
+
+<p>CCTV • Money Counting Machines • Nashik</p>
+
+</section>
+
+<section class="services">
+
+<div class="grid">
+
+<div class="card">
+<video autoplay muted loop playsinline>
+<source src="videos/cctv.mp4" type="video/mp4">
+</video><div class="card-content">
+<h3>CCTV Systems</h3>
+<p>Advanced surveillance technology.</p>
+</div>
+</div>
+
+<div class="card">
+<video autoplay muted loop playsinline>
+<source src="videos/machine.mp4" type="video/mp4">
+<div class="card-content">
+<h3>Money Counting Machines</h3>
+<p>Precision and speed for businesses..</p>
+</div>
+</div>
+
+<div class="card">
+<video autoplay muted loop playsinline>
+<source src="videos/install.mp4" type="video/mp4">
+<div class="card-content">
+<h3>Installation</h3>
+<p>Professional setup and support..</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>ExpressTech</h3>
+
+<p>Nashik, Maharashtra</p>
+
+<br>
+
+<a href="https://wa.me/919271769166">WhatsApp</a> |
+<a href="#">Instagram</a>
+
+</footer>
+
+<a href="https://wa.me/919271769166" class="whatsapp">
+WA
+</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128/examples/js/loaders/GLTFLoader.js"></script>
+
+<script>
+
+/* LOADER */
+
+window.onload=()=>{
+
+setTimeout(()=>{
+document.getElementById("loader").style.display="none"
+},1500)
+
+}
+
+/* SCENE */
+
+const scene=new THREE.Scene()
+
+const camera=new THREE.PerspectiveCamera(
+75,window.innerWidth/window.innerHeight,.1,1000)
+
+const renderer=new THREE.WebGLRenderer({
+alpha:true,
+antialias:true
+})
+
+renderer.setSize(window.innerWidth,window.innerHeight)
+document.body.appendChild(renderer.domElement)
+
+/* LIGHT */
+
+scene.add(new THREE.AmbientLight(0xffffff,.6))
+
+const light=new THREE.PointLight(0x00ff88,2)
+light.position.set(5,5,5)
+scene.add(light)
+
+/* PARTICLES */
+
+const particles=new THREE.BufferGeometry()
+const count=2000
+
+const positions=new Float32Array(count*3)
+
+for(let i=0;i<count*3;i++)
+positions[i]=(Math.random()-.5)*50
+
+particles.setAttribute(
+"position",
+new THREE.BufferAttribute(positions,3)
+)
+
+const particleMaterial=new THREE.PointsMaterial({
+color:0x00ff88,
+size:.02
+})
+
+const particleMesh=new THREE.Points(
+particles,
+particleMaterial
+)
+
+scene.add(particleMesh)
+
+/* LOAD CCTV MODEL */
+
+const loader=new THREE.GLTFLoader()
+
+let model
+
+loader.load("cctv.glb", function(gltf){
+
+model = gltf.scene
+
+model.scale.set(1.5,1.5,1.5)
+
+model.position.set(0,0,0)
+
+scene.add(model)
+
+console.log("Model loaded successfully")
+
+})
+
+camera.position.z=5
+
+/* MOUSE CONTROL */
+
+let mouseX=0
+let mouseY=0
+
+document.addEventListener("mousemove",(e)=>{
+
+mouseX=(e.clientX/window.innerWidth-.5)
+mouseY=(e.clientY/window.innerHeight-.5)
+
+})
+
+/* ANIMATE */
+
+function animate(){
+
+requestAnimationFrame(animate)
+
+particleMesh.rotation.y+=.0005
+
+if(model){
+
+model.rotation.y+=.003
+
+model.rotation.y+=mouseX*.02
+
+model.rotation.x+=mouseY*.01
+
+model.position.y=Math.sin(Date.now()*.001)*.2
+
+}
+
+renderer.render(scene,camera)
+
+}
+
+animate()
+
+/* RESPONSIVE */
+
+window.addEventListener("resize",()=>{
+
+camera.aspect=window.innerWidth/window.innerHeight
+camera.updateProjectionMatrix()
+
+renderer.setSize(window.innerWidth,window.innerHeight)
+
+})
+
+</script>
+<!-- CENTER GET QUOTE BUTTON -->
+
+<a href="https://wa.me/919271769166" class="center-quote-btn">
+Get Quote
+</a>
+
+<style>
+
+.center-quote-btn{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+padding:18px 45px;
+background:#00ff88;
+color:black;
+font-size:18px;
+font-weight:500;
+border-radius:40px;
+text-decoration:none;
+box-shadow:0 0 25px #00ff88;
+z-index:999;
+animation:centerGlow 2s infinite;
+transition:0.3s;
+}
+
+.center-quote-btn:hover{
+transform:translate(-50%,-50%) scale(1.08);
+box-shadow:0 0 50px #00ff88;
+}
+
+@keyframes centerGlow{
+0%{box-shadow:0 0 15px #00ff88;}
+50%{box-shadow:0 0 40px #00ff88;}
+100%{box-shadow:0 0 15px #00ff88;}
+}
+
+</style>
+
+</body>
+</html>
